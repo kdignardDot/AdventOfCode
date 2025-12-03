@@ -1,0 +1,14 @@
+# .net build
+bin/
+obj/
+
+# vscode settings
+.vscode/
+*.code-workspace
+
+# temp files
+*.user
+*.suo
+*.tmp
+*.temp
+*.log
